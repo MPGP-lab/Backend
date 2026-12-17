@@ -1,0 +1,15 @@
+{
+  "start": 540,
+  "deadline": 660,
+  "stops": [
+    {"id":"A", "open":570, "close":620, "service":10},
+    {"id":"B", "open":540, "close":560, "service":5},
+    {"id":"C", "open":600, "close":630, "service":7}
+  ],
+  "travel": [
+    [0, 3, 10, 22],
+    [5, 0, 12, 14],
+    [12, 8, 0, null],
+    [9, 15, 16, 0]
+  ]
+}
